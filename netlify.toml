@@ -1,9 +1,9 @@
 # Netlify only hosts the static React frontend (in /frontend).
 # The FastAPI backend in /backend needs a separate host if you want it live.
 [build]
-  base = "frontend"
-  command = "bun run build"
-  publish = "dist"
+  # Paths are from the repo root, so CLI and GitHub deploys resolve them the same way
+  command = "bun install --cwd frontend && bun run --cwd frontend build"
+  publish = "frontend/dist"
 
 # Send unknown paths back to index.html so the single-page app handles them
 [[redirects]]
