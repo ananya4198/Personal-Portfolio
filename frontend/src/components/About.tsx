@@ -5,8 +5,9 @@ const coursework = [
     "Calculus I & II",
     "Statistics",
   ];
-  const languages = ["Java", "JavaScript", "TypeScript", "C++", "HTML/CSS"];
-  const tools = ["React", "Git & GitHub", "Unity", "Godot", "Android Studio", "VS Code", "Eclipse"];
+  const languages = ["Java", "JavaScript", "TypeScript", "Python", "C++", "HTML/CSS"];
+  const frameworks = ["React", "Tailwind CSS", "pandas", "NumPy"];
+  const tools = ["Git", "GitHub", "VS Code", "Netlify", "Claude Code", "Unity", "Godot", "Android Studio", "Eclipse"];
   
   export default function About() {
     return (
@@ -35,7 +36,15 @@ const coursework = [
             </div>
           </div>
           <div className="skill-group">
-            <p className="label">Frameworks & tools</p>
+            <p className="label">Frameworks & libraries</p>
+            <div className="pills">
+              {frameworks.map((framework) => (
+                <span key={framework} className="pill pill-outline">{framework}</span>
+              ))}
+            </div>
+          </div>
+          <div className="skill-group">
+            <p className="label">Developer tools</p>
             <div className="pills">
               {tools.map((tool) => (
                 <span key={tool} className="pill pill-outline">{tool}</span>
