@@ -14,9 +14,9 @@ export type Project = {
     {
       id: "umd-simulator",
       title: "UMD Simulator",
-      org: "Team project",
+      org: "UMD App Dev Club Hackathon",
       year: "Dec 2026",
-      summary: "A walkable 1:1 3D UMD campus in the browser, with quests for every year, bikes, a jetpack and multiplayer lobbies for up to 8 friends.",
+      summary: "Won the App Dev Club hackathon. A walkable 1:1 3D UMD campus in the browser, with quests for every year, bikes, a jetpack and multiplayer lobbies for up to 8 players.",
       tags: ["JavaScript", "three.js", "React", "Multiplayer"],
       cover: "/covers/umd-simulator.svg",
       link: "https://umdsimulator.pages.dev",
